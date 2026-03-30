@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maseru Community Hub - Events Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Maseru Community Hub</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="categories.html" class="nav-link">News</a></li>
+                <li><a href="article.html" class="nav-link active">Events</a></li>
+                <li><a href="multimedia.html" class="nav-link">Videos</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Events Calendar</h1>
+            <p>What's happening in your neighborhood this week</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="section" id="festival">
+            <h2>November Community Events</h2>
+            <table style="width: 100%; border-collapse: collapse; background: white; border-radius: var(--border-radius); overflow: hidden; box-shadow: var(--shadow-soft);">
+                <thead>
+                    <tr style="background: var(--sunset-orange); color: white;">
+                        <th style="padding: 1.5rem; text-align: left;">Date</th>
+                        <th style="padding: 1.5rem; text-align: left;">Event</th>
+                        <th style="padding: 1.5rem; text-align: center;">Location</th>
+                        <th style="padding: 1.5rem; text-align: center;">RSVP</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #eee;">
+                        <td style="padding: 1.5rem; font-weight: 600;">Sat Nov 16<br>10AM-4PM</td>
+                        <td style="padding: 1.5rem;">
+                            <strong>Cultural Festival</strong><br>
+                            Traditional music, dance, food from 10 Qoaling clans
+                        </td>
+                        <td style="padding: 1.5rem; text-align: center;">Qoaling Grounds</td>
+                        <td style="padding: 1.5rem; text-align: center;">
+                            <a href="contact.html#festival" style="color: var(--sunset-orange);">RSVP</a>
+                        </td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #eee;">
+                        <td style="padding: 1.5rem; font-weight: 600;">Mon Nov 18<br>6PM</td>
+                        <td style="padding: 1.5rem;">
+                            <strong>Neighborhood Watch Meeting</strong><br>
+                            Security updates and patrol schedules
+                        </td>
+                        <td style="padding: 1.5rem; text-align: center;">Community Hall</td>
+                        <td style="padding: 1.5rem; text-align: center;">Open</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 1.5rem; font-weight: 600;">Sat Nov 23<br>9AM-12PM</td>
+                        <td style="padding: 1.5rem;">
+                            <strong>Skills Workshop</strong><br>
+                            Digital literacy for 50 youth (ages 15-25)
+                        </td>
+                        <td style="padding: 1.5rem; text-align: center;">Youth Center</td>
+                        <td style="padding: 1.5rem; text-align: center;">
+                            <a href="contact.html#skills" style="color: var(--sunset-orange);">Limited spots</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="video-section">
+            <h2>Event Highlights</h2>
+            <div class="video-container">
+                <video controls poster="https://picsum.photos/800/450?random=10">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                </video>
+            </div>
+            <p style="margin-top: 1.5rem; color: var(--light-text);">Last week's cultural festival highlights</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="categories.html">← News</a> | <a href="multimedia.html">Videos →</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

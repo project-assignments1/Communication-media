@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maseru Community Hub - Video Interviews</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Maseru Community Hub</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="categories.html" class="nav-link">News</a></li>
+                <li><a href="article.html" class="nav-link">Events</a></li>
+                <li><a href="multimedia.html" class="nav-link active">Videos</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Community Videos</h1>
+            <p>Resident interviews, event highlights, neighborhood stories</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="section video-section">
+            <h2 id="repair">Road Repair Progress</h2>
+            <div class="video-container" style="max-width: 900px; margin: 0 auto 4rem;">
+                <video controls poster="https://picsum.photos/900/500?random=12">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+            </div>
+            <p style="text-align: center; font-size: 1.2rem; color: var(--light-text); max-width: 800px; margin: 0 auto;">
+                Ward Councilor explains Phase 2 timeline and traffic updates for Qoaling main road improvements.
+            </p>
+        </section>
+
+        <section class="event-grid">
+            <article class="event-card">
+                <video controls style="width: 100%; height: 250px; object-fit: cover;" poster="https://picsum.photos/600/400?random=13">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                </video>
+                <div class="event-content">
+                    <p class="event-date">Festival Highlights</p>
+                    <h3>Qoaling Cultural Day</h3>
+                    <p>Dance, music, traditional food from local clans.</p>
+                </div>
+            </article>
+            <article class="event-card">
+                <img src="https://picsum.photos/400/250?random=14" alt="Youth workshop">
+                <div class="event-content">
+                    <p class="event-date">Skills Training</p>
+                    <h3>Youth Digital Workshop</h3>
+                    <p>First cohort graduates computer skills program.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="trending-events">
+            <h2>Most Watched Videos</h2>
+            <ol>
+                <li><a href="#repair">Road Repair Update (2.1K views)</a></li>
+                <li><a href="#festival">Cultural Festival Highlights (1.8K)</a></li>
+                <li><a href="#market">Market Vendor Stories (950 views)</a></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="article.html">← Events</a> | <a href="contact.html">Contact →</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
